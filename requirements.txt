@@ -1,4 +1,0 @@
-streamlit
-dotenv
-python-dotenv
-google
